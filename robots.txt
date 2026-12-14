@@ -1,5 +1,4 @@
-# Draft site. Every page carries <meta name="robots" content="noindex, nofollow">.
-# Crawling is left open on purpose: Google must be able to read a page to see its noindex tag.
-# At launch, remove the noindex tags from the pages and add a sitemap line here.
 User-agent: *
 Allow: /
+
+Sitemap: https://kpaxpharmaceuticals.com/sitemap.xml
